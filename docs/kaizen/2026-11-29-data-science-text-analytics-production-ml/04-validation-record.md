@@ -96,3 +96,7 @@ Repeat revisions: 55478260dbf0dd857b677beb5be52f97903ad48c, de4a3a538aafa47434c2
 - retained, 7-utf8, exit 1. See the normal command and exit above. Related isolated or targeted controls are listed separately.
 
 An inherited workspace-wide comparison finds unrelated owner catalogue drift. Only the two owners published by this cycle are eligible for a pin refresh. The eleven-owner envelope and independent strict owner checks have separate receipts. Environment-isolated repeats are listed separately.
+
+## Concurrent main integration
+
+The separate algorithm cycle reached main at `ce676efdf64b58bd05a9ad8807270315a24fc198`. This cycle integrated it at `74afa62dd87277c5acbf468c4d7b141fb8d58b5c`. Both README entries and both owners’ task records survived. The algorithm and repair queue handoffs each passed the normal validator on the integrated checkout. The combined AGENTS.md and README.md measured 18,799 tokens with o200k_base, above the 8,000-token startup target.
