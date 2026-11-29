@@ -85,7 +85,7 @@ Ask what decision the operator must make and by when. Resolve each selected owne
 | Answer from a dated service manual | Engineering, `ai-rag-patterns`; start with a passage lookup |
 | Produce acceptance criteria, a release decision or a rollback runbook | SDLC, requirements and deployment phases |
 
-On a mixed brief, send the measurement or replay receipt to the modelling owner before comparing predictions. Give SDLC the results and remaining blockers. For an ambiguous “improve the queue” request, identify the operator action before selecting a model. An unavailable owner, label source or manual revision stays open. Include the accessible fallback and who resolves the gap. Validate a proposed handoff with `python scripts/validate-contracts.py --schema schemas/handoff.schema.json --instance handoff.yaml --catalog catalog/engines.yaml`. A ranked search hit or a valid handoff alone cannot authorise release.
+On a mixed brief, send the measurement or replay receipt to the modelling owner before comparing predictions. Give SDLC the results and remaining blockers. For an ambiguous “improve the queue” request, identify the operator action before selecting a model. An unavailable owner, label source or manual revision stays open. Include the accessible fallback and who resolves the gap. Validate a proposed handoff with `python scripts/validate-contracts.py --schema schemas/handoff.schema.json --instance handoff.yaml --catalog catalog/engines.yaml`. The membership check reads the catalogue’s declared integration status. Verify the actual router and required evidence in the installation before assigning work. A ranked search hit or a valid handoff alone cannot authorise release.
 
 ## Chwezi app and system interface work
 

@@ -53,11 +53,14 @@ def validate_catalog(instance: Any) -> list[str]:
 
 
 def validate_handoff_owners(instance: dict, catalog: dict) -> list[str]:
-    known = {owner["id"] for owner in catalog["engines"]}
+    known = {owner["id"]: owner.get("integration", {}).get("status") for owner in catalog["engines"]}
     selected = [owner["id"] for owner in instance["engines"]]
     if not selected:
         return ["handoff has no selected engine"]
     errors = [f"unknown catalogue engine: {name}" for name in selected if name not in known]
+    for name in selected:
+        if name in known and known[name] != "available":
+            errors.append(f"catalogue cannot confirm availability of {name}")
     if len(selected) != len(set(selected)):
         errors.append("duplicate handoff engine")
     return errors

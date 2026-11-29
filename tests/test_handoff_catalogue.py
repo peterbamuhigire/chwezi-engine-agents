@@ -14,3 +14,9 @@ def test_membership_is_independent_of_schema_shape():
     for ids in ([], ["unavailable-owner"], ["chwezi-dev-engine", "chwezi-dev-engine"]):
         invalid = dict(handoff, engines=[{"id": name, "reason": "trial"} for name in ids])
         assert contracts.validate_handoff_owners(invalid, catalog)
+
+
+def test_registered_pending_owner_is_not_ready():
+    catalog = {"engines": [{"id": "repair-ops", "integration": {"status": "pending"}}]}
+    proposed = {"engines": [{"id": "repair-ops"}]}
+    assert contracts.validate_handoff_owners(proposed, catalog)
