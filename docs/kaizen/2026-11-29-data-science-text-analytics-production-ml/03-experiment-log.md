@@ -18,3 +18,9 @@ python -m pytest tests/test_handoff_catalogue.py -q
 ~~~
 
 See [runtime and source checks](runtime-and-sources.md) for the fitted model, the deterministic procedures and unmeasured outcomes.
+
+## Independent transfer after both readings
+
+Revision `de4a3a538aafa47434c2f58b9d70679818b334e5`. The ordinary worked handoff and a blocked handoff passed schema and catalogue validation. A made-up owner passed original shape-only validation and exited 2 with the catalogue check. An available registered engine assigned outside its role passed structural checks at both revisions. Applying the documented ownership rules separately kept approval with the accountable owner and held the handoff.
+
+The local independent review preserved the original failures, tested commands and input identities. Its SHA-256 is `551a6fe39eb52cd6fe8db35be8902f0245d924169e608cdc1f731d3220ceef8a`. The [validation record](04-validation-record.md) includes the clean-checkout rerun.

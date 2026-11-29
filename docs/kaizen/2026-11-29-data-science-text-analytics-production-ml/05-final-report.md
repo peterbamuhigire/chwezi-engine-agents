@@ -11,3 +11,5 @@ Baseline 2101a19728881c4c07577a183af0b808dfbf16ed. See the [original → first w
 Ten unique supplied Markdown works were read in two sequential local passes, covering 6,753,906 bytes and 483 interpreted ranges per pass. Original sections, reading notes and book files remained outside Git. Technical claims were checked against the synthetic trials and current documentation. Visual-only material unavailable in the supplied conversions remains unassessed.
 
 The owning maintainer will reassess on 13 December 2026 or sooner after a material change. See [open findings and triggers](06-next-cycle.md). No live rollout or customer data was used.
+
+The catalogue rejected a made-up owner in a fresh handoff. A real registered engine assigned outside its role passed structural validation, so the reviewer used the ownership rules to hold it.
