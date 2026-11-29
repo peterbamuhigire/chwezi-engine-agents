@@ -4,6 +4,9 @@
 
 Added analytical intent and owner handoffs, with an optional catalogue-membership check for selected engines.
 
+## 29 November 2026 — algorithm decision and evidence routing
+
+The orchestrator routes implementation proofs, speed work, measurable budgets and unresolved input rules to the corresponding owners. [Worked handoff](docs/kaizen/2026-11-29-practical-algorithm-engineering/02-routing-study.md).
 
 ## 29 November 2026 — native mobile engineering
 

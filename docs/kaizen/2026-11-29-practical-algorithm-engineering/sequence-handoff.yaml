@@ -1,0 +1,20 @@
+schema_version: '1.0'
+scope: Specify whether duplicate and out-of-order gate-counter events change the answer before optimizing the existing aggregation.
+engines:
+  - id: chwezi-sdlc-documentation
+    reason: Convert the operator's event-order and replay decisions into testable input requirements.
+  - id: chwezi-dev-engine
+    reason: Compare aggregation candidates against the approved event contract and an independent reference before timing them.
+inputs:
+  - Gate counters can reconnect and send groups of readings.
+  - The operator needs an exact count for each minute in the accepted time basis.
+sequence:
+  - Phase 02 requirements analysis records what each event represents, who guarantees event order, and how duplicate deliveries and late events count.
+  - Engineering reviews the accepted contract and compares aggregation candidates with an independent reference.
+  - Phase 05 acceptance checks the agreed output and workload thresholds against the revision-bound implementation results.
+evidence:
+  - A synthetic handoff with no implementation execution or approved event contract.
+blockers:
+  - NOT_ASSESSED — source ordering, replay identity and late-event semantics await the input-contract owner.
+  - NOT_ASSESSED — workload budget and executable oracle depend on the approved input contract.
+next_action: Ask the counter system owner which identity, order and lateness guarantees it can provide on reconnect, then verify the product rule with the operator.
