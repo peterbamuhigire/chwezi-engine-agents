@@ -13,3 +13,5 @@ Ten unique supplied Markdown works were read in two sequential local passes, cov
 The owning maintainer will reassess on 13 December 2026 or sooner after a material change. See [open findings and triggers](06-next-cycle.md). No live rollout or customer data was used.
 
 The catalogue rejected a made-up owner in a fresh handoff. A real registered engine assigned outside its role passed structural validation, so the reviewer used the ownership rules to hold it.
+
+The portfolio catalogue pins the published Engineering and SDLC revisions. Its final installed-owner check passed all 77 contract cases. The lexical test retrieved the intended engine first in 33 of 39 briefs.

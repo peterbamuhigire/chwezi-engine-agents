@@ -100,3 +100,19 @@ An inherited workspace-wide comparison finds unrelated owner catalogue drift. On
 ## Concurrent main integration
 
 The separate algorithm cycle reached main at `ce676efdf64b58bd05a9ad8807270315a24fc198`. This cycle integrated it at `74afa62dd87277c5acbf468c4d7b141fb8d58b5c`. Both README entries and both owners’ task records survived. The algorithm and repair queue handoffs each passed the normal validator on the integrated checkout. The combined AGENTS.md and README.md measured 18,799 tokens with o200k_base, above the 8,000-token startup target.
+
+## Released owners and integrated catalogue
+
+The owner generator updated the two cycle-owned public pins. Engineering `81a7b60b1deb4552420243f7e199eccb77cf5680` and SDLC `e41b926f6f8970340baebd73d9acd07d49e5d530` were each verified on their remote main and reconciled locally. The generator checked all 11 catalogue pins against their respective release commits. The installed-owner overlay passed 77/77 contract cases. Lexical first choice reached the intended engine in 33/39 cases and the intended skill in 30/39. Three of four required companion skills appeared in the first five results. Live host dispatch remains unassessed.
+
+Pin and route runner unit suite: 47 passed. All five checks ran at `17977793290aa9f972726a15581751369a426e16`.
+
+| Check | Exit | Seconds |
+|---|---:|---:|
+| catalog-schema | 0 | 1.07 |
+| catalog-powershell | 0 | 2.2 |
+| pin-and-oracle-tests | 0 | 82.84 |
+| contract-oracles | 0 | 14.9 |
+| pin-generator | 0 | 8.21 |
+
+The suite marketplace previously advertised 168 skills for Engineering. Its published manifest contains 169. The normal checker moved from 22 correct and one mismatch (exit 1) to 23 correct and zero mismatches (exit 0) after the count was updated. Run `node scripts/generate-plugin-manifest.js --check-marketplace --workspace-root <installed-engines> --suite-root .` from this repository.
