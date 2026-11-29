@@ -1,5 +1,9 @@
 # Changelog
 
+## 29 November 2026 — algorithm decision and evidence routing
+
+The orchestrator routes implementation proofs, speed work, measurable budgets and unresolved input rules to the corresponding owners. [Worked handoff](docs/kaizen/2026-11-29-practical-algorithm-engineering/02-routing-study.md).
+
 ## 29 November 2026 — native mobile engineering
 
 The orchestrator identifies native, shared-rule and SDLC owners and carries missing Apple evidence through the release handoff. [Cycle record](docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
