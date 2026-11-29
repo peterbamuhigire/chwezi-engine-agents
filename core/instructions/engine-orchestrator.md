@@ -73,6 +73,16 @@ engine finds a missing or untestable requirement, route it back to the owner
 as a blocker; do not invent an acceptance criterion, stakeholder intent, or
 source to close the gap.
 
+For algorithm work, resolve the named owner through `catalog/engines.yaml`,
+then use its own router.
+
+| Request | Owner and handoff |
+|---|---|
+| Make existing code faster | Engineering (`chwezi-dev-engine`, `algorithm-selection-and-complexity`). Carry the workload and a correctness comparator into the timing trial. |
+| Prove this implementation is correct | Engineering. Carry the actual input contract, proof assumptions and a checkable argument or independent oracle. |
+| Specify a performance budget | SDLC (`chwezi-sdlc-documentation`, Phase 02 for requirements and Phase 05 for acceptance). Capture the user's task, workload, target environment and measurable threshold with the requirement owner. |
+| The input contract is unclear | Send the blocking question to the input-contract owner (SDLC Phase 02 for a project requirement). Keep any algorithm decision that depends on the answer open. |
+
 ## Chwezi app and system interface work
 
 The Chwezi Product Excellence Standard was adopted by Lead Developer Peter
