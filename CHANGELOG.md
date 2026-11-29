@@ -1,5 +1,10 @@
 # Changelog
 
+## 29 November 2026 — native mobile engineering
+
+The orchestrator identifies native, shared-rule and SDLC owners and carries missing Apple evidence through the release handoff. [Cycle record](docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
+
+
 ## 2026-11-17 - auto-agents 2.2.0: parallel lanes
 
 - `--lane <name>` runs an independent lane of one repository: overlay config `auto-agents/lanes/<name>.json`, its own state, worktree and branch `auto-agents/lane-<name>-<runner>`.
