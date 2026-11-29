@@ -70,6 +70,6 @@ Pin refresh and verification used `python scripts/refresh_released_commits.py --
 | contract-oracles | 0 | 28.8 |
 | pin-generator | 0 | 25.55 |
 
-An additional run indexed the SKILL.md files directly from all eleven published revisions selected by this catalogue. The exact released set passed 77/77 contract cases. Across the 39 ranked cases, the first-choice engine matched 33 times and the first-choice skill matched 30 times. This run took 55.65 s.
+An additional run indexed the SKILL.md files directly from all eleven published revisions selected by this catalogue. The exact released set passed 77/77 contract cases. Across the 39 ranked cases, the first-choice engine matched 33 times and the first-choice skill matched 30 times. This run took 3.44 s.
 
 The whole-package public-hygiene scan reproduced the same four pre-existing machine-path findings in auto-agents on original and retained trees. The README readability check passed all six limits. Both the original and the pre-pin mobile validation failed the public-hygiene and marketplace-count stages. [Mobile validation before pin refresh](https://github.com/peterbamuhigire/chwezi-engine-agents/actions/runs/46233779071). [Pre-cycle hosted validation](https://github.com/peterbamuhigire/chwezi-engine-agents/actions/runs/46177808373).

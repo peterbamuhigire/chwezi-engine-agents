@@ -14,4 +14,4 @@ The trial used the approved GPT-6.2 Sol/medium role configuration and a Windows 
 
 ## Published owner selection
 
-The catalogue now resolves the community engineering examples at `93697982645c67b33bc44ca20155684370b0ef39` and SDLC acceptance guidance at `7ea388cb5dd44bc38d3d8085825069972ee6a670`. The standard released-commit generator ran against eleven clean snapshots. Nine existing selections stayed at their previous published catalogue revisions. The two revised selections were checked against their owners’ remote main refs.
+The catalogue now resolves the community engineering examples at `bfe2f172f5b12be6ab85fed760fe530ba9488fa3` and SDLC acceptance guidance at `7ea388cb5dd44bc38d3d8085825069972ee6a670`. The standard released-commit generator ran against eleven clean snapshots. Nine existing selections stayed at their previous published catalogue revisions. The two revised selections were checked against their owners’ remote main refs.
