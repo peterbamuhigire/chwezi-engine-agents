@@ -2,7 +2,7 @@
 
 Chwezi Engine Agents routes portfolio work to the smallest set of engines that owns it and records handoffs for people who maintain one or more engine checkouts. Each domain engine remains the source of its own skills and doctrine; this package provides shared catalogue, installation, host and validation tools.
 
-For an iPhone focus bug, an Android process restart or a decision about sharing one rule, use the [mobile ownership guidance](core/instructions/engine-orchestrator.md#product-quality-gate) and the [routing study](docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
+For an iPhone focus bug, an Android process restart or a decision about sharing one rule, use the [mobile ownership guidance](core/instructions/engine-orchestrator.md#chwezi-app-and-system-interface-work) and the [routing study](docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).
 
 Start with the [engine orchestrator](core/instructions/engine-orchestrator.md) to choose owners, then use the [handoff contract](core/contracts/handoff.yaml) to carry scope, sequence, evidence and next action. The [specialist job descriptions](core/instructions/specialist-execution-contract.md#specialist-job-descriptions) define consultation and review roles.
 
