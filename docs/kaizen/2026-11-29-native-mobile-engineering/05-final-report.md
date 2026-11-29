@@ -11,3 +11,7 @@ The trial used the approved GPT-6.2 Sol/medium role configuration and a Windows 
 [Open findings and retest owner](06-next-cycle.md).
 
 [Scored normal handoffs and elapsed times](01-baseline-scorecard.md). Both frozen public-engine overlays passed all 77 existing contract cases. Exact skill rank one stayed 30/39 and engine rank one stayed 33/39 on the larger legacy oracle. The six new routing probes are reported separately.
+
+## Published owner selection
+
+The catalogue now resolves the community engineering examples at `93697982645c67b33bc44ca20155684370b0ef39` and SDLC acceptance guidance at `7ea388cb5dd44bc38d3d8085825069972ee6a670`. The standard released-commit generator ran against eleven clean snapshots. Nine existing selections stayed at their previous published catalogue revisions. The two revised selections were checked against their owners’ remote main refs.

@@ -57,3 +57,19 @@ Baseline `6a7dcd801361ecf0847f4c353a00dc9ee1a57832`. Candidate source revisions 
 | validate_catalog · `powershell -NoProfile -File tests/validate_catalog.ps1` | 0 / 21.3s | 0 / 8.26s |  |
 
 The first full Python runs inherited a workspace-wide engine-root override. That leaks a real sibling into tests designed for empty temporary engine directories. The isolated repeats remove that variable. Cross-engine maintenance checks intentionally use the installed portfolio and also report older unrelated drift.
+
+## Catalogue release validation
+
+Pin refresh and verification used `python scripts/refresh_released_commits.py --write` followed by `--check` with the same eleven-engine snapshot directory supplied to both root options. The retained catalog schema, PowerShell validator, pin and oracle unit tests, and frozen-overlay contract suite were rerun after the two published pins changed.
+
+| Release check | Exit | Seconds |
+|---|---:|---:|
+| catalog-schema | 0 | 2.59 |
+| catalog-powershell | 0 | 5.45 |
+| pin-and-oracle-tests | 0 | 207.71 |
+| contract-oracles | 0 | 28.8 |
+| pin-generator | 0 | 25.55 |
+
+An additional run indexed the SKILL.md files directly from all eleven published revisions selected by this catalogue. The exact released set passed 77/77 contract cases. Across the 39 ranked cases, the first-choice engine matched 33 times and the first-choice skill matched 30 times. This run took 55.65 s.
+
+The whole-package public-hygiene scan reproduced the same four pre-existing machine-path findings in auto-agents on original and retained trees. The README readability check passed all six limits. Both the original and the pre-pin mobile validation failed the public-hygiene and marketplace-count stages. [Mobile validation before pin refresh](https://github.com/peterbamuhigire/chwezi-engine-agents/actions/runs/46233779071). [Pre-cycle hosted validation](https://github.com/peterbamuhigire/chwezi-engine-agents/actions/runs/46177808373).
