@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "scope": "Compare next-shift actions in a fictional ticket backlog using approved synthetic inputs.",
+  "engines": [
+    {
+      "id": "chwezi-dev-engine",
+      "reason": "Reconcile repeated revisions, compare a rule with a trained model and produce a replay receipt."
+    },
+    {
+      "id": "chwezi-sdlc-documentation",
+      "reason": "Trace the operator requirement to evidence and record the outstanding release decision."
+    }
+  ],
+  "inputs": [
+    "Cutoff and ticket revision contract",
+    "Dated service-manual revision",
+    "Available labels and staffed review limit"
+  ],
+  "sequence": [
+    "Engineering returns dated subgroup counts, missing labels and replay verdict.",
+    "SDLC checks those observations and assigns the open user trial to the shift supervisor."
+  ],
+  "evidence": [
+    "Engineering repair-queue example, including per-class performance and recovery log",
+    "SDLC requirements trace and recorded human-test gap"
+  ],
+  "blockers": [
+    "Representative operator trial outstanding",
+    "Real label delay and review capacity unmeasured"
+  ],
+  "next_action": "Keep staffed queue review and run the observed user task before reconsidering promotion."
+}

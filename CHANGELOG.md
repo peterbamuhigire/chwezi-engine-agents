@@ -1,5 +1,10 @@
 # Changelog
 
+## 29 November 2026 — data science and production ML
+
+Added analytical intent and owner handoffs, with an optional catalogue-membership check for selected engines.
+
+
 ## 29 November 2026 — native mobile engineering
 
 The orchestrator identifies native, shared-rule and SDLC owners and carries missing Apple evidence through the release handoff. [Cycle record](docs/kaizen/2026-11-29-native-mobile-engineering/00-scope.md).

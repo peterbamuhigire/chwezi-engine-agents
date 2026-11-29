@@ -73,6 +73,20 @@ engine finds a missing or untestable requirement, route it back to the owner
 as a blocker; do not invent an acceptance criterion, stakeholder intent, or
 source to close the gap.
 
+## Analysis, data pipelines and model handoffs
+
+Ask what decision the operator must make and by when. Resolve each selected owner in the installation’s catalogue. Honour a host’s private routing boundary before handing any evidence to a community owner.
+
+| Requested result | Community owner and first skill |
+|---|---|
+| Describe unresolved tickets by site or shift | Engineering, `python-data-analytics` |
+| Import late corrections, reconcile keys or rerun a batch | Engineering, `python-data-pipelines` |
+| Rank new tickets from labelled examples | Engineering, `python-ml-predictive`, then `ai-evaluation` |
+| Answer from a dated service manual | Engineering, `ai-rag-patterns`; start with a passage lookup |
+| Produce acceptance criteria, a release decision or a rollback runbook | SDLC, requirements and deployment phases |
+
+On a mixed brief, send the measurement or replay receipt to the modelling owner before comparing predictions. Give SDLC the results and remaining blockers. For an ambiguous “improve the queue” request, identify the operator action before selecting a model. An unavailable owner, label source or manual revision stays open. Include the accessible fallback and who resolves the gap. Validate a proposed handoff with `python scripts/validate-contracts.py --schema schemas/handoff.schema.json --instance handoff.yaml --catalog catalog/engines.yaml`. A ranked search hit or a valid handoff alone cannot authorise release.
+
 ## Chwezi app and system interface work
 
 The Chwezi Product Excellence Standard was adopted by Lead Developer Peter
@@ -93,8 +107,6 @@ unless they reproduce product screens.
 | Engineering gates | `chwezi-dev-engine` front-end, mobile, offline and POS skills (for example `frontend-architecture`, `kmp-development`, `android-development`, `ios-development`, `pwa-offline-first`, `pos-sales-operations-engineering`) | Idempotency, offline durability, backend authorisation, performance on the declared baseline device, tests |
 | Interface wording | `chwezi-design-engine` `ux-writing-and-microcopy`; where the operator's local routing table lists a private writing engine, its interface-copy skill owns the wording | Labels, state and error messages, payment and sync wording, number and date wording, translation-ready strings |
 | Money, tax and statutory values | `chwezi-accounting-doctrine` | Recognition, posting and reconciliation behind the figures shown |
-
-For a repair-queue request, first name the output the operator will use. A count by site and time calls for engineering's Python data analytics route. Importing late corrections or reconciling duplicate rows belongs to Python data pipelines. Ranking unseen tickets against labelled outcomes belongs to Python predictive ML and AI evaluation. A question about a service manual belongs to retrieval with dated passage evidence. Add a generative step only when the requested answer needs it and a grounded comparison justifies its burden. SDLC owns the requirements, acceptance and operating runbook when those documents are requested. Carry unavailable labels or manual revisions forward as gaps.
 
 For a native mobile handoff, name the decision that the next owner needs to make. Route iPhone navigation, VoiceOver focus or Dynamic Type to the engineering catalogue’s `ios-development` skill. Route Android task recreation and lifecycle behaviour to `android-development`. A decision about sharing a domain rule across Android and Apple targets goes to `kmp-development` with both native owners supplying platform evidence. If the deliverable is a test plan or an architecture decision record, SDLC owns that document (Phase 05 test plan or Phase 09 architecture decision records) and Engineering supplies revision-bound results. Preserve the design gate for affected journeys. Two platform names alone do not call for a shared component. If the concern is two platform-specific failures, keep separate native owners. If an Apple runtime is unavailable, continue the shared tests and Android trial, name the iOS owner and the exact outstanding simulator or device observation, and return that open gate with the handoff.
 

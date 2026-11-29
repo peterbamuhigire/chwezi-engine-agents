@@ -52,10 +52,22 @@ def validate_catalog(instance: Any) -> list[str]:
     return errors
 
 
+def validate_handoff_owners(instance: dict, catalog: dict) -> list[str]:
+    known = {owner["id"] for owner in catalog["engines"]}
+    selected = [owner["id"] for owner in instance["engines"]]
+    if not selected:
+        return ["handoff has no selected engine"]
+    errors = [f"unknown catalogue engine: {name}" for name in selected if name not in known]
+    if len(selected) != len(set(selected)):
+        errors.append("duplicate handoff engine")
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--schema", required=True, type=Path)
     parser.add_argument("--instance", required=True, type=Path)
+    parser.add_argument("--catalog", type=Path, help="check selected handoff owners against this engine catalogue")
     args = parser.parse_args()
     if not args.schema.is_file() or not args.instance.is_file():
         missing = args.schema if not args.schema.is_file() else args.instance
@@ -71,6 +83,18 @@ def main() -> int:
         failures_text = [f"{error_path(error)}: {error.message}" for error in failures]
         if args.schema.name == "engine-catalog.schema.json" and not failures:
             failures_text.extend(validate_catalog(instance))
+        if args.catalog and not failures_text:
+            if args.schema.name != "handoff.schema.json":
+                failures_text.append("--catalog applies only to handoff.schema.json")
+            else:
+                catalog = load_yaml_or_json(args.catalog)
+                catalog_schema = json.loads((Path(__file__).resolve().parents[1] / "schemas/engine-catalog.schema.json").read_text(encoding="utf-8"))
+                catalog_failures = list(Draft202012Validator(catalog_schema).iter_errors(catalog))
+                if catalog_failures:
+                    failures_text.extend("invalid catalogue: " + e.message for e in catalog_failures)
+                else:
+                    failures_text.extend(validate_catalog(catalog))
+                    failures_text.extend(validate_handoff_owners(instance, catalog))
     except (ImportError, ModuleNotFoundError) as exc:
         print(f"NOT ASSESSED: dependency unavailable: {exc}", file=sys.stderr)
         return 3
